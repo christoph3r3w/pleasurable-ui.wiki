@@ -23,3 +23,9 @@
 
 ### **Project board setup**
 
+[https://github.com/users/christoph3r3w/projects/7](Project Board)
+
+[https://github.com/christoph3r3w/pleasurable-ui/issues](Issues)
+
+### 
+
