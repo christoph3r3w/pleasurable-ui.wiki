@@ -1,6 +1,6 @@
 # 17 Mei - Iteration 1 
 
-## **[Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)**
+## **[Team Canvas Bord 🪧 ](https://miro.com/app/board/uXjVNlArbXk=/)**
 
 ## Wat willen we opleveren?
 
