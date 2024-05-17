@@ -1,5 +1,7 @@
 # 17 Mei - Iteration 1 
 
+## **[Team Canvas Bord](https://miro.com/app/board/uXjVNlArbXk=/)**
+
 ## Wat willen we opleveren?
 
 **[Gezamenlijke project goals](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W1%E2%80%902024#project-goals-for-week-12)**
