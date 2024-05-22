@@ -43,9 +43,6 @@ Jason : Ik vind de samenwerking ook goed gaan, we hebben een goed projectboard a
 
 # 24 Mei - Iteration 2
 
-### Wat willen we opleveren?
-
-
 
 ### Hoever zijn we? 
 
