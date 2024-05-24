@@ -72,14 +72,14 @@ Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook p
 
 - Categorie route fixen - [Issue #28](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=63442658)
 -  Redesign homepage highlight section voor desktop bouwen - [Issue #44](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64378004)
-- Article scroll bar, auteur toevoegen bouwen - [Issue #10](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=62699454)
+- Article scroll bar afmaken volgends design in Figma - [Issue #10](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=62699454)
 
 **Jason :**
 
-- [UI States voor buttons implementeren](https://github.com/christoph3r3w/pleasurable-ui/issues/35)
-- toevoegen darkmode button in header design
-- Header voor desktop bouwen
-- Button UI states implementeren
-- View page transitions from home to article 
+- UI States voor buttons implementeren - [Issue #35](https://github.com/christoph3r3w/pleasurable-ui/issues/35)
+- Toevoegen Darkmode button in header design - []()
+- Header voor desktop bouwen - []()
+- Button UI states implementeren - []()
+- View page transitions from home to article - []()
 
 **# 31 Mei - Iteration 3**
