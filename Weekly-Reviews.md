@@ -46,11 +46,11 @@ Jason : Ik vind de samenwerking ook goed gaan, we hebben een goed projectboard a
 
 ### Hoever zijn we? 
 
-
+De website is bijna volledig functioneel op een paar dingen na maar dit willen we nog allemaal afmaken en samenbrengen (mergen) vandaag. 
 
 ### Wat moet er nog gedaan worden?
 
-
+Er moeten nog verschillende tests worden gedaan bijvoorbeeld voor de volledige functionaliteit en als de site volledig up to date is kwa merges en live staat kunnen we bijvoorbeeld meerdere lighthouse tests doen of andere. Dit zullen we in week 3 gaan doen. Daarnaast willen we ook in week 3 de homepage nog levendiger maken door animaties en interacties toe te voegen met bijvoorbeeld scroll driven animations. 
 
 ### Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
 
