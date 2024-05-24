@@ -60,4 +60,26 @@ Christopher :
 
 Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook proberen issues sneller af te ronden zodat we verder kunnen met het pleasurable maken van de website wat we al deels hebben gedaan maar de website is nog lang niet zoals we het eigenlijk willen hebben. Om deze reden moet er gewoon iets meer vaart achter het bouwen wat ik zelf ook moet en ga doen. 
 
-# 31 Mei - Iteration 3
+### Nieuwe takenverdeling :
+
+**Jesse :** 
+
+- Darkmode functie maken met JS - [Issue #39](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64373841)
+- Time & date parser voor elke pagina in server JS - [Issue #40](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64374014)
+- Footer voor mobiel en desktop implementeren van design [Issue #42](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64376626)
+
+**Christopher :**
+
+- Categorie route fixen - [Issue #28](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=63442658)
+-  Redesign homepage highlight section voor desktop bouwen - [Issue #44](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64378004)
+- Article scroll bar, auteur toevoegen bouwen - []()
+
+**Jason :**
+
+- [UI States voor buttons implementeren](https://github.com/christoph3r3w/pleasurable-ui/issues/35)
+- toevoegen darkmode button in header design
+- Header voor desktop bouwen
+- Button UI states implementeren
+- View page transitions from home to article 
+
+**# 31 Mei - Iteration 3**
