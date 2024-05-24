@@ -50,10 +50,13 @@ De website is bijna volledig functioneel op een paar dingen na maar dit willen w
 
 ### Wat moet er nog gedaan worden?
 
-Er moeten nog verschillende tests worden gedaan bijvoorbeeld voor de volledige functionaliteit en als de site volledig up to date is kwa merges en live staat kunnen we bijvoorbeeld meerdere lighthouse tests doen of andere. Dit zullen we in week 3 gaan doen. Daarnaast willen we ook in week 3 de homepage nog levendiger maken door animaties en interacties toe te voegen met bijvoorbeeld scroll driven animations. 
+Er moeten nog verschillende tests worden gedaan bijvoorbeeld voor de volledige functionaliteit en als de site volledig up to date is kwa merges en live staat kunnen we bijvoorbeeld nog een lighthouse tests doen of andere. Daarnaast willen we ook in week 3 de homepage nog levendiger proberen maken door animaties en interacties toe te voegen met bijvoorbeeld scroll driven animations. 
 
 ### Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
 
 Jesse : Er had sneller gereageerd kunnen worden op mijn PR's verder vind ik dat we nogsteeds goed communiceren ook via teams, iedereen weet duidelijk wat die moet doen. DUS laten we de laatste week ff doorzetten.
 
+Christopher : 
+
+Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook proberen issues sneller af te ronden zodat we verder kunnen met het pleasurable maken van de website wat we al deels hebben gedaan maar de website is nog lang niet zoals we het eigenlijk willen hebben. 
 # 31 Mei - Iteration 3
