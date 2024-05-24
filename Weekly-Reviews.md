@@ -79,6 +79,7 @@ Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook p
 - UI States voor buttons implementeren - [Issue #35](https://github.com/christoph3r3w/pleasurable-ui/issues/35)
 - Toevoegen Darkmode button in header design - []()
 - Header voor desktop bouwen - [Issue #45](https://github.com/users/christoph3r3w/projects/7/views/1?pane=issue&itemId=64378618)
+- Highlight section op desktop redesign
 - View page transitions from home to article - []()
 
 **# 31 Mei - Iteration 3**
