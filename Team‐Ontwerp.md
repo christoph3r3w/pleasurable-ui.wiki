@@ -3,6 +3,13 @@
 ## **Designs**
 > figma link 
 
+> projects 
+
+> https://github.com/christoph3r3w/pleasurable-ui/issues/6 
+
+> https://github.com/christoph3r3w/pleasurable-ui/issues/8
+
+
 ## **Header**
 
 <img width="600" alt="hompe-page mobile layout" src="https://github.com/christoph3r3w/pleasurable-ui/assets/144007933/ee28e4a5-d0b9-4212-b1c3-6ca93b883a08">
@@ -11,7 +18,11 @@
 
 ## **Buttons**
 
-> project :
+> project : 
+
+> https://github.com/christoph3r3w/pleasurable-ui/issues/35
+
+> https://github.com/christoph3r3w/pleasurable-ui/issues/13
 
 ## **Page-loader**
 
@@ -36,10 +47,11 @@
 > project : https://github.com/christoph3r3w/pleasurable-ui/pull/18
 
 ## **Darkmode**
+> project : https://github.com/christoph3r3w/pleasurable-ui/issues/39
 
 ## **Footer**
 
-> project : 
+> project : https://github.com/christoph3r3w/pleasurable-ui/issues/42
 
 # Christopher 
 
@@ -47,19 +59,19 @@
 
 <img width="600" alt="detail-page desktop layout" src="https://github.com/christoph3r3w/pleasurable-ui/assets/144007933/38611194-d645-420e-96e2-efe40f6dc5bd">
 
-> project
+> project : https://github.com/christoph3r3w/pleasurable-ui/pull/36
 
 ## **Progress-bar**
 
 ![ezgif-2-0c266f46c4](https://github.com/christoph3r3w/pleasurable-ui/assets/144007933/9a6b2b61-9524-4626-98b3-435ed46861f2)
 
-> project
+> project :  https://github.com/christoph3r3w/pleasurable-ui/blob/149f3bfc5e332608997422560daf06ac8658d721/public/styles/detail.css#L5-L23
 
 ## **Landmark image enhancement**
 
 ![ezgif-2-71870b8477](https://github.com/christoph3r3w/pleasurable-ui/assets/144007933/b5d8395f-f43b-4192-87d2-c6322e516630)
 
-> project
+> project : https://github.com/christoph3r3w/pleasurable-ui/blame/6adecc12a5739c7c6ded953ddd43671558b50c6c/public/styles/detail.css#L517-L533
 
 ## **Button-navbar**
 
