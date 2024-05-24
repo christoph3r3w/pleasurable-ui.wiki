@@ -58,5 +58,6 @@ Jesse : Er had sneller gereageerd kunnen worden op mijn PR's verder vind ik dat 
 
 Christopher : 
 
-Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook proberen issues sneller af te ronden zodat we verder kunnen met het pleasurable maken van de website wat we al deels hebben gedaan maar de website is nog lang niet zoals we het eigenlijk willen hebben. 
+Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook proberen issues sneller af te ronden zodat we verder kunnen met het pleasurable maken van de website wat we al deels hebben gedaan maar de website is nog lang niet zoals we het eigenlijk willen hebben. Om deze reden moet er gewoon iets meer vaart achter het bouwen wat ik zelf ook moet en ga doen. 
+
 # 31 Mei - Iteration 3
