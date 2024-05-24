@@ -54,4 +54,6 @@ Er moeten nog verschillende tests worden gedaan bijvoorbeeld voor de volledige f
 
 ### Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
 
+Jesse : Er had sneller gereageerd kunnen worden op mijn PR's verder vind ik dat we nogsteeds goed communiceren ook via teams, iedereen weet duidelijk wat die moet doen. DUS laten we de laatste week ff doorzetten.
+
 # 31 Mei - Iteration 3
