@@ -82,4 +82,32 @@ Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook p
 - Highlight section op desktop redesign
 - View page transitions from home to article - []()
 
-**# 31 Mei - Iteration 3**
+# To DO - Woensdag 
+
+JW : 
+
+- Theme picker afmaken
+- UI states voor buttons afmaken 
+
+JK : 
+
+- 
+-
+
+C : 
+
+-
+-
+
+///
+
+Algemeen : 
+
+- Merges
+- Functionality tests en fixes 
+- Lighthouse test
+- Documentation checken en aanvullen 
+
+
+
+# 31 Mei - Iteration 3
