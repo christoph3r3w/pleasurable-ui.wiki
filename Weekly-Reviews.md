@@ -1,13 +1,13 @@
 # 17 Mei - Iteration 1 
 
-## **[Team Canvas Bord 🪧 ](https://miro.com/app/board/uXjVNlArbXk=/)**
+# **[Team Canvas Bord 🪧 ](https://miro.com/app/board/uXjVNlArbXk=/)**
 
-## Wat willen we opleveren?
+# Wat willen we opleveren?
 
 **[Gezamenlijke project goals](https://github.com/Jason2426/pleasurable-ui/wiki/S11%E2%80%90W1%E2%80%902024#project-goals-for-week-12)**
 > Lees in mijn wiki onze gezamenlijke project goals die we aan het begin van de week hebben samengesteld.
 
-## Hoever zijn we? 
+# Hoever zijn we? 
 
 **[Project - Backlog](https://github.com/users/christoph3r3w/projects/7/views/1)**
 > In onze backlog kun je bij de 'done' kolom alle issues zien die we hebben aangepakt in de eerste week.
@@ -23,7 +23,7 @@
 * Eerste pull requests zijn gemaakt.
 
 
-## Wat moet er nog gedaan worden?
+# Wat moet er nog gedaan worden?
 
 **[Project - Backlog](https://github.com/users/christoph3r3w/projects/7/views/1)**
 > In de backlog kolom kun je zien aan welke issues we nog moeten beginnen.
@@ -31,7 +31,7 @@
 Er moet nog veel gedaan worden onder andere de site volledig functioneel maken en styling voor alle paginas ook voor de verschillende apparaten. 
 
 
-## Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
+# Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
 
 Jesse : Samenwerking gaat goed, we kunnen wel iets meer doen kwa code. 
 
@@ -44,15 +44,15 @@ Jason : Ik vind de samenwerking ook goed gaan, we hebben een goed projectboard a
 # 24 Mei - Iteration 2
 
 
-### Hoever zijn we? 
+# Hoever zijn we? 
 
 De website is bijna volledig functioneel op een paar dingen na maar dit willen we nog allemaal afmaken en samenbrengen (mergen) vandaag. 
 
-### Wat moet er nog gedaan worden?
+# Wat moet er nog gedaan worden?
 
 Er moeten nog verschillende tests worden gedaan bijvoorbeeld voor de volledige functionaliteit en als de site volledig up to date is kwa merges en live staat kunnen we bijvoorbeeld nog een lighthouse tests doen of andere. Daarnaast willen we ook in week 3 de homepage nog levendiger proberen maken door animaties en interacties toe te voegen met bijvoorbeeld scroll driven animations. 
 
-### Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
+# Hoe gaat de samenwerking, wat gaat goed en wat kan beter?
 
 Jesse : Er had sneller gereageerd kunnen worden op mijn PR's verder vind ik dat we nogsteeds goed communiceren ook via teams, iedereen weet duidelijk wat die moet doen. DUS laten we de laatste week ff doorzetten.
 
@@ -60,7 +60,7 @@ Christopher :
 
 Jason : De samenwerking gaat nog steeds prima denk ik, we moeten daarnaast ook proberen issues sneller af te ronden zodat we verder kunnen met het pleasurable maken van de website wat we al deels hebben gedaan maar de website is nog lang niet zoals we het eigenlijk willen hebben. Om deze reden moet er gewoon iets meer vaart achter het bouwen wat ik zelf ook moet en ga doen. 
 
-### Nieuwe takenverdeling :
+# Nieuwe takenverdeling :
 
 **Jesse :** 
 
@@ -112,11 +112,11 @@ Algemeen :
 
 # 31 Mei - Iteration 3
 
-### Hoe ver zijn we gekomen
+# Hoe ver zijn we gekomen
 
 De website is voor een heel groot deel af maar er zijn nog een paar bugs die gefixt kunnen worden en er zijn een paar pagina's die nog niet volledig werkend zijn. De pagina's waar we deze sprint op hebben gefocust dus de homepagina en detailpagina zijn functioneel compleet werkend. 
 
-### Wat moet er nog gedaan worden
+# Wat moet er nog gedaan worden
 
 Zoals we al eerder aan hebben gegeven zijn er nog een paar bug fixes die we kunnen doen. Gebaseerd op de feedback van de opdrachtgevers kunnen we de gemaakte pagina's nog verbeteren door bijvoorbeeld meer informatie toe te voegen aan de home pagina en een paar veranderingen op de detailpagina. Verder eventueel de resterende pagina's.  
 
