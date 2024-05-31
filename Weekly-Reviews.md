@@ -111,3 +111,21 @@ Algemeen :
 
 
 # 31 Mei - Iteration 3
+
+### Hoe ver zijn we gekomen
+
+De website is voor een heel groot deel af maar er zijn nog een paar bugs die gefixt kunnen worden en er zijn een paar pagina's die nog niet volledig werkend zijn. De pagina's waar we deze sprint op hebben gefocust dus de homepagina en detailpagina zijn functioneel compleet werkend. 
+
+### Wat moet er nog gedaan worden
+
+Zoals we al eerder aan hebben gegeven zijn er nog een paar bug fixes die we kunnen doen. Gebaseerd op de feedback van de opdrachtgevers kunnen we de gemaakte pagina's nog verbeteren door bijvoorbeeld meer informatie toe te voegen aan de home pagina en een paar veranderingen op de detailpagina. Verder eventueel de resterende pagina's.  
+
+### Hoe ging de samenwerking
+
+Jesse : In het algemeen ging de samenwerking. PR's waren snel en goed gereviewed. Het was erg duidelijk wat iedereen moest doen door de goed gestructuereerde projectboard. IK vond het ook fijn om met feature branches te werken en daardoor hadden we amper problemen met code mergen. 
+Als ik de samenwerking een cijfer moest geven is dat een dikke vette super dikke 10 ✌️ ✌️ 
+
+Christopher : Samenwerking ging goed, de communicatie was ook goed want alles werd ook duidelijk gecommuniceerd. We hebben veel tijd samen gespendeerd op school en daardoor konden we makkelijker dingen oplossen. Omdat we een goed gestructureerde projectboard hadden gemaakt aan het begin hebben we een voordeel gehad met de samenwerking. 
+
+Jason : Ik vond de samenwerking ook soepel lopen, wat jesse en christopher al eerder hebben gezegd over het goed gestructureerde projectboard klopt ook. Hierdoor konden we makkelijk samenwerken en dit heeft ons erg geholpen door het hele project heen want alles was erg duidelijk
+
