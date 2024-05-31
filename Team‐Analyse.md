@@ -27,5 +27,6 @@
 
 ### [Issues](https://github.com/christoph3r3w/pleasurable-ui/issues)
 
-## 
+## Feedback presentatie 
+
 
